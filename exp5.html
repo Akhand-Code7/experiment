@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple form </title>
+</head>
+<body>
+    <fieldset>
+    <h2 align="center"> Student Registration form</h2>
+    <hr>
+    <form action="./response.html" target="_blank" method="post">
+        <label>Name:</label>
+        <input type="text" name="name" minlength="5" maxlength="10" required>
+        <br>
+        <BR>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <BR>
+        <br>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" required>
+        <br>
+        <br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" required> Male
+        <input type="radio" name="gender" value="Female" required> Female
+        <input type="radio" name="gender" value="others" required> Others
+        <br>
+        <br>
+        <label>Course:</label>
+        <select name="Course" required>
+        <option value="">--Select Course--</option>
+        <option value="b.tech">B.Tech</option>
+        <option value="bca">BCA</option>
+        <option value="mca">MCA</option>
+        </select>
+        <br>
+        <br>
+         <label for="tel">Contact:</label>
+        <input type="tel" name="tel" id="tel">
+        <br>
+        <br>
+        <label for="add">Address:</label>
+        <textarea name="address" rows="3" cols="30" id="add"></textarea>
+        <br>
+        <br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+        <hr>
+        <h3 align="center">2026 Student Registration portal</h3>
+
+    </form>
+    </fieldset>
+</body>
+</html>
