@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    padding: 5px 10px;
+}
+
+/* Main Container */
+.main-container {
+    width: 100%;
+    min-height: 190px;
+    border: 1px solid #333;
+    background-color: #f5f6f8;
+    padding: 7px;
+}
+
+/* Navbar */
+header {
+    width: 100%;
+    height: 25px;
+    background-color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+header h2 {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* Product Section */
+.product-section {
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+/* Product Card */
+.product-card {
+    width: 165px;
+    background-color: white;
+    padding: 4px;
+    border-radius: 3px;
+}
+
+/* Product Image */
+.product-card img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Product Information */
+.product-info {
+    padding: 5px 2px;
+}
+
+.product-info h3 {
+    font-size: 10px;
+    margin-bottom: 4px;
+}
+
+.description {
+    font-size: 8px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-size: 9px;
+    color: green;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.price span {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 8px;
+    margin-left: 5px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 7px;
+    background-color: #0875d1;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005bb5;
+}

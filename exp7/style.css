@@ -1,0 +1,63 @@
+/* Main Container */
+.container {
+    width: 100%;
+    min-height: 85px;
+    border: 1px solid black;
+}
+
+/* Header */
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 8px;
+}
+
+header h2 {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* First Navigation */
+.menu {
+    display: block;
+    padding: 5px;
+}
+
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    color: black;
+    text-decoration: none;
+    padding: 5px;
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+/* Second Navigation */
+.second-menu {
+    display: block;
+    padding: 5px;
+    clear: both;
+}
+
+.second-menu a {
+    display: inline-block;
+    background-color: lightgreen;
+    color: black;
+    text-decoration: none;
+    padding: 5px;
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+/* Clear Float */
+.clear {
+    clear: both;
+}
+
+/* Hover Effect */
+.menu a:hover,
+.second-menu a:hover {
+    background-color: orange;
+}
